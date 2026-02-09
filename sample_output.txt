@@ -1,0 +1,73 @@
+Loaded resume from: sample_resume.txt
+
+=== RoleColor score distribution ===
+Builder: 0.54
+Thriver: 0.14
+Enabler: 0.26
+Supportee: 0.06
+
+(Sum: 1.00)
+Dominant role: Builder
+
+=== Original summary ===
+Generative AI Engineer
+Seasoned Generative AI Engineer with 8+ years of experience pioneering cutting-edge language models and multimodal systems. Expert in transformer architectures, reinforcement learning, and ethical AI development. Led a team that improved model efficiency by 40% while reducing bias by 35%. Specializes in developing AI solutions that drive innovation and solve complex business challenges at scale.
+WORK EXPERIENCE
+Generative AI Engineer
+02/2024 – Present
+Blackwood & Bailey
+Spearheaded the development of a revolutionary multi-modal AI system, integrating vision, language, and audio processing capabilities, resulting in a 40% improvement in cross-domain task performance and securing a $10M contract with a Fortune 500 client.
+Led a team of 15 AI researchers and engineers in designing and implementing advanced few-shot learning algorithms, reducing model training time by 60% and enabling rapid deployment of customized AI solutions across diverse industries.
+Pioneered the integration of ethical AI principles into the company's generative models, resulting in a 30% reduction in bias-related incidents and positioning the organization as an industry leader in responsible AI development.
+Machine Learning Engineer
+09/2021 – 01/2024
+Carroway Innovations
+Architected and deployed a state-of-the-art generative AI platform for content creation, leveraging transformer-based models and reinforcement learning, which increased client productivity by 200% and generated $5M in annual recurring revenue.
+Collaborated with cross-functional teams to develop an AI-powered code generation tool, incorporating advanced static analysis and natural language processing techniques, resulting in a 50% reduction in software development time for enterprise clients.
+Implemented a novel approach to continual learning in generative models, enabling real-time adaptation to new data streams and reducing model drift by 70%, significantly enhancing the longevity and reliability of AI systems in production environments.
+AI Research Engineer
+12/2019 – 08/2021
+Covene & Finch
+Developed and optimized generative adversarial networks (GANs) for synthetic data generation, increasing dataset diversity by 300% and improving downstream model performance by 25% across multiple computer vision tasks.
+Designed and implemented a scalable infrastructure for distributed training of large language models, reducing training time by 40% and enabling the company to train models with over 100 billion parameters efficiently.
+Created an innovative AI-driven ideation tool that combined natural language processing and knowledge graphs, resulting in a 150% increase in creative output for marketing teams and securing three major client partnerships.
+SKILLS & COMPETENCIES
+Multimodal AI Architecture Design
+Large Language Model Fine-Tuning
+Neural Network Optimization
+Computer Vision Pipeline Development
+AI Model Performance Analytics
+Ethical AI Implementation Strategy
+Enterprise AI Solution Architecture
+PyTorch
+Hugging Face Transformers
+NVIDIA CUDA
+MLflow
+Agentic AI Systems Development
+Federated Learning Implementation
+COURSES / CERTIFICATIONS
+AWS Certified Machine Learning - Specialty
+02/2025
+Amazon Web Services (AWS)
+Professional Certificate in AI and Machine Learning
+02/2024
+IBM
+Deep Learning Specialization
+02/2023
+DeepLearning.AI
+Education
+Master of Science
+2016 - 2020
+Stanford University
+Stanford, California
+Computer Science
+Artificial Intelligence
+
+=== Rewritten summary (aligned to dominant RoleColor) ===
+Strategic Generative AI Engineer with a strong focus on system architecture, scalable solutions, and long-term product thinking.
+
+Proven ability to design and build solutions that support growth and innovation.
+
+Drives technical vision and leads initiatives from concept to delivery.
+
+Comfortable owning roadmap and translating strategy into execution.
